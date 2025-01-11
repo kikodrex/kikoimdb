@@ -1,0 +1,27 @@
+.movie-carousel {
+    padding: 4px;
+    margin: -4px;
+}
+
+.movie-carousel .swiper-slide {
+    transition: transform 0.3s ease;
+}
+
+/* Hide navigation buttons by default */
+.nav-button {
+    opacity: 0;
+    transition: all 0.3s ease;
+    color: white;
+}
+
+/* Show navigation buttons on hover */
+.group:hover .nav-button {
+    opacity: 1;
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+    .nav-button {
+        display: none;
+    }
+}

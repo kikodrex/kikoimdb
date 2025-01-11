@@ -1,0 +1,128 @@
+.swiper-button-next,
+.swiper-button-prev {
+    color: white !important;
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 40px !important;
+    height: 40px !important;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    top: auto !important;
+    bottom: 2rem !important;
+}
+
+.swiper-button-prev {
+    left: auto !important;
+    right: 6rem !important;
+}
+
+.swiper-button-next {
+    right: 2rem !important;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+    background-color: rgba(220, 38, 38, 0.8);
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+    font-size: 18px !important;
+}
+
+/* Pagination styles */
+.swiper-pagination {
+    bottom: 1rem !important;
+}
+
+.swiper-pagination-bullet {
+    width: 8px !important;
+    height: 8px !important;
+    background: rgba(255, 255, 255, 0.5) !important;
+    opacity: 1 !important;
+}
+
+.swiper-pagination-bullet-active {
+    background: #dc2626 !important;
+    /* red-600 */
+    transform: scale(1.2);
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+
+    .swiper-button-next,
+    .swiper-button-prev {
+        display: none !important;
+    }
+
+    .hero-content {
+        padding-bottom: 3rem;
+        /* Space for pagination */
+    }
+
+    .hero-title {
+        font-size: 2rem !important;
+        line-height: 1.2 !important;
+    }
+
+    .hero-overview {
+        font-size: 1rem !important;
+        -webkit-line-clamp: 2;
+    }
+
+    .hero-rating {
+        flex-wrap: wrap;
+    }
+
+    .swiper-pagination {
+        bottom: 0.5rem !important;
+    }
+
+    .swiper-pagination-bullet {
+        width: 6px !important;
+        height: 6px !important;
+    }
+}
+
+/* Fade effect */
+.swiper-fade .swiper-slide {
+    opacity: 0 !important;
+    transition: opacity 0.5s ease;
+}
+
+.swiper-fade .swiper-slide-active {
+    opacity: 1 !important;
+}
+
+/* Text animations */
+.hero-title {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.hero-overview {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease 0.2s, transform 0.8s ease 0.2s;
+}
+
+.hero-button {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease 0.4s, transform 0.8s ease 0.4s;
+}
+
+.hero-rating {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease 0.3s, transform 0.8s ease 0.3s;
+}
+
+.swiper-slide-active .hero-title,
+.swiper-slide-active .hero-overview,
+.swiper-slide-active .hero-button,
+.swiper-slide-active .hero-rating {
+    opacity: 1;
+    transform: translateY(0);
+}
